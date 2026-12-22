@@ -10,6 +10,9 @@ _As We Speak_ — TESOL, Speech, Pronunciation, & Listening Interest Section <br
 <a href="https://my.tesol.org/news/1420966" target="_blank" style="color: grey; text-decoration: underline;text-decoration-style: dotted;">Editor Letter</a>
 
 <span style="color:grey">(2026)</span> **Reviewer**<br/>
+_Saudi Journal of Language Studies_ (SJLS), Emerald Publishing. <a href="https://www.emerald.com/sjls" target="_blank" style="color: grey; text-decoration: underline;text-decoration-style: dotted;">Journal Page</a>
+
+<span style="color:grey">(2026)</span> **Reviewer**<br/>
 _Applied Linguistics_, Oxford Academic. <a href="https://academic.oup.com/applij" target="_blank" style="color: grey; text-decoration: underline;text-decoration-style: dotted;">Journal Page</a>
 
 <span style="color:grey">(2026)</span> **Reviewer**<br/>
